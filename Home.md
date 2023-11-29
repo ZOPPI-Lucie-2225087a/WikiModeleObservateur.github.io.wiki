@@ -4,4 +4,6 @@
 
 **Un Observateur est une partie interne du code qui a pour but de déclencher des actions lors d'un changement ou plusieurs demandés. Cela peut être une variable ou bien un bouton.**
 
+## Comment est-ce que ça marche?
+
 
